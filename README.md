@@ -1,3 +1,5 @@
+
+
 # Reasonix Memory Sync 🧠
 
 > 🐶 **AI Agent Notice / 给 AI 看的说明**
@@ -53,19 +55,19 @@ Reasonix 用久了积累了大量记忆和 MCP 配置。换新电脑时不想从
 ### Backup / 备份旧电脑
 
 ```bash
-node sync.js backup https://github.com/你的用户名/你的仓库.git
+node client/sync.js backup https://github.com/你的用户名/你的仓库.git
 ```
 
 ### Deploy / 部署到新电脑
 
 ```bash
-node sync.js deploy https://github.com/你的用户名/你的仓库.git
+node client/sync.js deploy https://github.com/你的用户名/你的仓库.git
 ```
 
 ### Verify / 校验数据
 
 ```bash
-node sync.js verify
+node client/sync.js verify
 ```
 
 ---
